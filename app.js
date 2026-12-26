@@ -20,11 +20,11 @@ const tile = (o,i,extra="") => `<button class="tile ${o.type==="video"?"play":""
 
 /* ---------- страницы ---------- */
 function home(){
-  const H = W.home.hero.map(a => find(...a));
+  const H = W.home.hero.map(a => a[1]==="me" ? {type:"photo",cat:"me",id:a[2],w:2000,h:2000,title:"Kvitka Production"} : find(...a));
   const [dp,dv] = [find(...W.home.photo), find(...W.home.video)];
   const door = (t,o,title) => `<div class="tile door"><a class="cover" href="#/${t}" aria-label="${T.types[t]}">${img(o,"(max-width:860px) 100vw, 50vw")}</a><div class="cap"><h2>${title}</h2><div class="links">${ORDER[t].map(c=>`<a href="#/${t}/${c}">${T.cats[c]}</a>`).join("")}</div></div></div>`;
   $("#main").innerHTML = `
-  <section class="hero">${H.map((o,i)=>`<div class="slide ${i?"":"on"} ${o.id==="img_1401"?"me":""}">${img(o,"100vw",i>0)}</div>`).join("")}
+  <section class="hero">${H.map((o,i)=>`<div class="slide ${i?"":"on"} ${o.cat==="me"?"me":""}">${img(o,"100vw",i>0)}</div>`).join("")}
     <div class="hero-in"><h1><b>KVITKA</b>PRODUCTION</h1><p class="tag">${T.tag[0]} <em>${T.tag[1]}</em></p><p class="t">${S.heroText}</p><a class="more" href="#/photo">${T.explore} <span>→</span></a></div>
     <button class="count" aria-label="${T.next}"><b>01</b><span>0${H.length}</span></button></section>
   <section class="doors" aria-label="${T.types.photo}, ${T.types.video}">${door("photo",dp,T.types.photo)}${door("video",dv,T.types.video)}</section>

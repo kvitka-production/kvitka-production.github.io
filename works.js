@@ -117,7 +117,7 @@ window.WORKS = {
   },
   // Что стоит на главной: [раздел, подраздел, файл]
   home: {
-    hero: [["photo","portrait","img_1401"],["photo","art","img_1296"],["photo","portrait","img_9887"],["photo","art","img_1810"]],
+    hero: [["photo","me","walk"],["photo","art","img_1296"],["photo","portrait","img_9887"],["photo","art","img_1810"]],
     photo: ["photo","portrait","img_1572"],
     video: ["video","clips","dariele"],
     about: ["photo","portrait","img_1401"],

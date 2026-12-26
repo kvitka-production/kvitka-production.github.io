@@ -139,7 +139,9 @@ nav .btn{margin-left:clamp(0px,3vw,50px);padding:10px 20px!important}
 @media(min-width:861px){.lang{order:3;margin-right:-8px}}
 .lang .on{text-decoration:underline;text-underline-offset:6px;font-weight:500}
 .foot .links a.nick{text-transform:none;font-size:13px}
-.slide.me img{object-position:53% 42%;filter:saturate(.6) brightness(.95)}
-@media(min-width:861px){.slide.me img{width:122%;max-width:none}}
 .split .pic img{object-position:52% 40%}
-@media(max-width:860px){.slide.me img{filter:saturate(.65) brightness(1.15);object-position:53% 30%}}
+.slide.me img{object-position:50% 47%;filter:saturate(.9) brightness(.6)}
+.slide.me:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0d0d0dcc 0,#0d0d0d00 24%)}
+@media(min-width:861px){.slide.me img{width:122%;max-width:none}}
+@media(max-width:860px){.slide.me img{position:relative;top:-24%;height:135%;object-position:49% 50%;filter:saturate(.9) brightness(.78)}}
+.slide.me{bottom:3px;overflow:hidden}
